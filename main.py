@@ -4,7 +4,7 @@ max_sales = 0
 best_selling_product = "None"
 
 for i in range(number_of_products):
-    product_name = input("Enter product name: ")
+    print("Processing product", i + 1)
     product_sales = int(input("Enter product sales: "))
 
     if product_sales > max_sales:
