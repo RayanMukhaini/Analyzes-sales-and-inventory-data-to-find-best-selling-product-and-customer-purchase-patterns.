@@ -10,7 +10,8 @@ for i in range(number_of_products):
     if product_sales > max_sales:
         max_sales = product_sales
         best_selling_product = product_name
-        print("New Best-Selling Product Identified")
+      print("Best seller updated successfully")
+
     else:
         print("Product is not the best seller")
 
